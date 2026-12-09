@@ -6,7 +6,7 @@
 <br>
 
 
-# Webapp <sup><sub>`🤖 AI-made`</sub></sup>
+# Webapp <sub><sup>`🤖 AI-made`</sup></sub>
 - **https://davidbevi.github.io/beeper-trayicon-patcher**
 
 Much faster, patches offline once loaded, [`downloadable`](https://davidbevi.github.io/beeper-trayicon-patcher/#download-webapp) for _total_ offline use
@@ -14,7 +14,7 @@ Much faster, patches offline once loaded, [`downloadable`](https://davidbevi.git
 <br>
 
 
-# Bash script <sup><sub>`❤️ human-made`</sub></sup>
+# Bash script <sub><sup>`❤️ human-made`</sup></sub>
 1) **PREP**: install the dependency `asar` [`[github/asar]`](https://github.com/electron/asar)
 2) **AUTO-INSTALL**: open a CLI in the working dir of your choice, then launch the guided installer with `curl -O https://raw.githubusercontent.com/DavidBevi/beeper-trayicon-patcher/refs/heads/main/beeper-trayicon-patcher.sh && source beeper-trayicon-patcher.sh install`
 
@@ -32,7 +32,7 @@ Put in a directory of your choice:
 </details>
 
 
-<details><summary><b>Usage options</b></summary>
+<details open><summary><b>4 ways to use it</b></summary>
 
 - `[GUI]`: double-click `beeper-trayicon-patcher.sh` to patch with the files in that directory
 - `[GUI]`: select all the required files and drag-n-drop them onto `beeper-trayicon-patcher.sh`
