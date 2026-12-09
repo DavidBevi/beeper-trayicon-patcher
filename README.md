@@ -5,20 +5,21 @@
 
 <br>
 
-# Web page
-- **[beeper-trayicon-patcher web](https://davidbevi.github.io/beeper-trayicon-patcher)**
-- much faster, patches offline, you can download the webpage for offline launch+use [download [`index.html`](https://git-link.vercel.app/api/download?url=https%3A%2F%2Fgithub.com%2FDavidBevi%2Fbeeper-trayicon-patcher%2Fblob%2Fmain%2Findex.html)]
-- `🤖 AI-made`: I dislike AI more than I like it, but I had to attend an AI-course and make something `╮(°᎑°)╭`
+
+# Webapp <sup><sub>`🤖 AI-made`</sub></sup>
+- **https://davidbevi.github.io/beeper-trayicon-patcher**
+
+Much faster, patches offline once loaded, [`downloadable`](https://davidbevi.github.io/beeper-trayicon-patcher/#download-webapp) for _total_ offline use
 
 <br>
 
-# Bash script
-- `❤️ human-made`
-- has many options for advanced use (see them below)
-- **PREP**: install the dependency `asar` [`[github/asar]`](https://github.com/electron/asar)
-- **AUTO-INSTALL**: open a CLI in the working dir of your choice, then launch the guided installer with `curl -O https://raw.githubusercontent.com/DavidBevi/beeper-trayicon-patcher/refs/heads/main/beeper-trayicon-patcher.sh && source beeper-trayicon-patcher.sh install`
 
-<details><summary>— or click here to show manual installation steps —</summary>
+# Bash script <sup><sub>`❤️ human-made`</sub></sup>
+1) **PREP**: install the dependency `asar` [`[github/asar]`](https://github.com/electron/asar)
+2) **AUTO-INSTALL**: open a CLI in the working dir of your choice, then launch the guided installer with `curl -O https://raw.githubusercontent.com/DavidBevi/beeper-trayicon-patcher/refs/heads/main/beeper-trayicon-patcher.sh && source beeper-trayicon-patcher.sh install`
+
+
+<details><summary><b>Manual installation steps</b></summary>
 
 Put in a directory of your choice:
 - `Beeper*.AppImage` from your PC or from [`[beeper.com]`](https://beeper.com)
@@ -30,21 +31,28 @@ Put in a directory of your choice:
   - `[CLI]`: `chmod +x "/path/to/beeper-trayicon-patcher.sh"`
 </details>
 
-### Usage options
+
+<details><summary><b>Usage options</b></summary>
+
 - `[GUI]`: double-click `beeper-trayicon-patcher.sh` to patch with the files in that directory
 - `[GUI]`: select all the required files and drag-n-drop them onto `beeper-trayicon-patcher.sh`
 - `[CLI]` directly: `"/path/to/beeper-trayicon-patcher.sh" [OPTION...]`
 - `[CLI]` sourcing: `. "/path/to/beeper-trayicon-patcher.sh" [OPTION...]`
+</details>
 
-### Optional arguments (`CLI`)
+
+<details><summary><b>Optional arguments (<code>CLI</code>)</b></summary>
+
 - `install` to launch the guided installer
 - `-h` or `--help` to show help page and exit
 - `-v` or `--version` to show version and exit
 - `-f` or `--forced` to skip confirmation prompt and patch directly
 - `-o=/file/path` or `--out=/file/path` to use a custom filename for the output
 - `path/to/file` to pass custom file-paths for the required files (if they are in a different directory)
+</details>
 
-----
 
-### Demo gif
+<details><summary><b>Demo gif</b></summary>
+  
 ![Demo gif](./bpr-patcher-demo.gif)
+</details>
